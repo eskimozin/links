@@ -1,14 +1,16 @@
 const sections = [
   {
     title: "Onde as lives acontecem?",
-    legend: "Na KICK. Entre no nosso Discord e seja notificado sempre que tiver live!",
+    legend: "Na Twitch, KICK e Youtube. Escolha a plataforma de sua preferência e curta a live!",
+    // legend: "Na KICK. Entre no nosso Discord e seja notificado sempre que tiver live!",
     className: "general-list",
     link: "https://kick.com/eskimozin",
     img: "./img/kick.svg",
     listItems: [
       {
         order: 1,
-        visible: false,
+        visible: true,
+        supportMultistream: true,
         name: "twitch.tv/eskimozin",
         link: "https://www.twitch.tv/eskimozin",
         img: "./img/twitch.jpg",
@@ -18,6 +20,7 @@ const sections = [
       {
         order: 2,
         visible: true,
+        supportMultistream: true,
         name: "kick.com/eskimozin",
         link: "https://kick.com/eskimozin",
         img: "./img/kick.svg",
@@ -26,8 +29,19 @@ const sections = [
         title: "Kick"
       },
       {
-        order: 3,
+        order: 4,
         visible: true,
+        supportMultistream: true,
+        name: "youtube.com/@eskimozinlives/live",
+        link: "https://www.youtube.com/@eskimozinlives/live",
+        img: "./img/youtube.jpg",
+        imgStyle: "w-100",
+        alt: "Logo do Youtube",
+        title: "Youtube"
+      },
+      {
+        order: 4,
+        visible: false,
         name: "entre no nosso discord",
         link: "https://discord.com/invite/fSzDQkBxcf",
         img: "./img/discord.png",

@@ -5,9 +5,18 @@ import Modal from 'react-bootstrap/Modal';
 import Form from 'react-bootstrap/Form'; // Importar o componente Form
 import {sections} from "../data/lives.js";
 import {useCallback, useEffect, useRef, useState} from "react"; // Importar useEffect
+import {multistream} from "../data/config.js";
 
 function Lives() {
-  const multiStreamSections = [...sections];
+  let multiStreamSections;
+  
+  if (multistream) {
+    const multiStreamItems = [{...sections[0], "listItems": sections[0].listItems.filter(i => i.supportMultistream)}];
+    multiStreamSections = [...multiStreamItems];
+  }
+  
+  else multiStreamSections = [...sections];
+  console.log(multiStreamSections);
   
   // Estado para controlar a visibilidade do conteúdo principal
   const [captchaComplete, setCaptchaComplete] = useState(true);

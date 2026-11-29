@@ -8,9 +8,12 @@ const links = {
   base: "/links/",
 }
 
+const multistream = true;
+
 export {
   baseUrl,
   postalBox,
   host,
-  links
+  links,
+  multistream,
 }

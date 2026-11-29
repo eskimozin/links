@@ -113,7 +113,8 @@ function App() {
                   if (isIndex) return <Route index element={<Component/>} key="index"/>;
                   return <Route path={path} element={<Component/>} key={path}/>;
                 })}
-                <Route path="/links" element={<Navigate to="/" replace/>}/>
+                <Route path="/links" element={<Navigate to="/home" replace/>}/>
+                <Route path="/" element={<Navigate to="/home" replace/>}/>
                 <Route path="*" element={<NoExists/>}/>
               </Route>
             </Routes>
