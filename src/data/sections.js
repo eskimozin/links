@@ -149,11 +149,11 @@ const sections = [
       {
         order: 5,
         visible: true,
-        name: "lives do eskimozin",
+        name: "eskimozin lives",
         link: "https://www.youtube.com/@eskimozinlives",
         img: "./img/favicon.png",
-        alt: "Foto de perfil do lives do eskimozin",
-        title: "Lives do eskimozin"
+        alt: "Foto de perfil do eskimozin lives",
+        title: "Eskimozin lives"
       }
     ]
   },
