@@ -2,7 +2,7 @@ import {Suspense, useEffect} from 'react';
 import 'bootstrap/dist/css/bootstrap.min.css';
 import * as bootstrap from 'bootstrap';
 import AOS from 'aos';
-import {BrowserRouter, Route, Routes, Outlet, useLocation} from "react-router-dom";
+import {HashRouter, Route, Routes, Outlet, useLocation} from "react-router-dom";
 
 import {Header} from "./components/Header";
 import {Footer} from "./components/Footer";
@@ -28,7 +28,7 @@ const GlobalSlashEnforcer = () => {
   useEffect(() => {
     const path = window.location.pathname;
     if (path === '/links') {
-      window.history.replaceState(null, '', path + '/');
+      window.history.replaceState(null, '', `${path}/${window.location.search}${window.location.hash}`);
     }
   }, [location]); // Re-executa quando a localização muda.
   
@@ -59,7 +59,7 @@ function App() {
   
   return (
     <AppContext value={{}}>
-      <BrowserRouter basename="/links">
+      <HashRouter>
         <GlobalSlashEnforcer/>
         <Suspense fallback={<Loading/>}>
           <div className="App">
@@ -76,7 +76,7 @@ function App() {
             </Routes>
           </div>
         </Suspense>
-      </BrowserRouter>
+      </HashRouter>
     </AppContext>
   );
 }
