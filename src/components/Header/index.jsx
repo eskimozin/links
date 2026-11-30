@@ -81,20 +81,14 @@ function Header() {
       
       <header className="animate-from-bottom">
         <div className={"gradient-area"}>
-          <Link
-            to="https://instagram.com/eskimozin"
-            rel="noreferrer noopener"
-            data-toggle="tooltip"
-            data-placement="top"
-            data-bs-custom-class="custom-tooltip"
-            title="Eskimo no Instagram"
+          <div
             className={"position-relative"}
           >
             <div className={"d-block rounded-pill px-2 position-absolute top-50 text-body bg-white"} style={{left: "6rem"}}>
               <span className={"text-nowrap text-sml d-block d-none"} style={{margin: "0.125rem 0"}}>em hiato²</span>
             </div>
             <img src={faviconImg} alt="Imagem do Eskimozin"/>
-          </Link>
+          </div>
         </div>
         <div
           className={"d-flex flex-wrap gap-2 align-items-center justify-content-center bg-transparent p-0 mx-auto rounded-0 w-auto mt-3"}

@@ -2,7 +2,7 @@
   "name": "links",
   "description": "Links de redes sociais, canais e de contato do Eskimozin",
   "private": true,
-  "version": "1.3.0",
+  "version": "1.8.0",
   "type": "module",
   "scripts": {
     "dev": "vite",
