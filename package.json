@@ -4,6 +4,9 @@
   "private": true,
   "version": "1.8.0",
   "type": "module",
+  "engines": {
+    "node": "^26.13"
+  },
   "scripts": {
     "dev": "vite",
     "build": "node register.build.js && vite build",
@@ -20,13 +23,6 @@
     "sync:version": "git pull origin main && node sync-version.js"
   },
   "dependencies": {
-    "@semantic-release/changelog": "^7.0.0",
-    "@semantic-release/commit-analyzer": "^13.0.1",
-    "@semantic-release/exec": "^7.1.0",
-    "@semantic-release/git": "^11.0.1",
-    "@semantic-release/github": "^12.0.11",
-    "@semantic-release/npm": "^13.2.0",
-    "@semantic-release/release-notes-generator": "^14.1.1",
     "aos": "^2.3.4",
     "bootstrap": "^5.3.9",
     "moment": "^2.31.0",
