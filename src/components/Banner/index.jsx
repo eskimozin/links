@@ -42,7 +42,7 @@ function Banner({title, subtitle, link, legend, linkName}) {
         <h2 className={"title mb-0 text-balance"}>{renderText(title)}</h2>
         <h2 className={"title mt-1 emphasis fw-bold text-balance"}>{renderText(subtitle)}</h2>
         <p className={"description text-balance"}>
-          {legend && legend?.trim() !== "-" ? (<><span className={"text-muted"}>{legend}</span>{" "}</>) : ""}
+          {legend && legend?.trim() !== "-" ? (<><span className={"text-muted"}>{renderText(legend)}</span>{" "}</>) : ""}
           <span>{renderText(linkName)}</span>
           <span>{linkImg}</span>
         </p>
